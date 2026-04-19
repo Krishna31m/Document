@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="color_pdf">#F44336</color>
+    <color name="color_word">#2196F3</color>
+    <color name="color_excel">#4CAF50</color>
+    <color name="color_ppt">#FF9800</color>
+    <color name="color_text">#9E9E9E</color>
+    <color name="color_image">#E91E63</color>
+    <color name="color_video">#673AB7</color>
+    <color name="color_audio">#00BCD4</color>
+    <color name="color_archive">#795548</color>
+    <color name="color_code">#607D8B</color>
+    <color name="color_unknown">#000000</color>
+</resources>
